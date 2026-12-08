@@ -29,6 +29,9 @@ In HTML builds using `doxtr-html-layout-grid`, typing `tron` anywhere on the doc
 
 ## Previews
 
+- **Live Browseable Showcase (HTML + Light/Dark PDFs + EPUB3):** https://doxtr.github.io/doxtr-theme-grid/ (type `tron` anywhere on the site to launch the Light Cycle mini-game)
+  - Direct Downloads: [PDF Light](https://doxtr.github.io/doxtr-theme-grid/_static/downloads/doxamples-light.pdf) · [PDF Dark](https://doxtr.github.io/doxtr-theme-grid/_static/downloads/doxamples-dark.pdf) · [EPUB3 Adaptive](https://doxtr.github.io/doxtr-theme-grid/_static/downloads/doxamples.epub) · [EPUB3 Light](https://doxtr.github.io/doxtr-theme-grid/_static/downloads/doxamples-light.epub) · [EPUB3 Dark](https://doxtr.github.io/doxtr-theme-grid/_static/downloads/doxamples-dark.epub)
+
 | Light | Dark |
 | --- | --- |
 | ![Grid HTML Light](previews/doxamples-grid-html-light.png) | ![Grid HTML Dark](previews/doxamples-grid-html-dark.png) |
